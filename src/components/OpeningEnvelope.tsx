@@ -195,7 +195,7 @@ export const OpeningEnvelope: React.FC<OpeningEnvelopeProps> = ({ isOpen, onOpen
           transition={{ duration: 0.9, delay: 0.45 }}
           className="text-xs uppercase tracking-[0.24em] text-[#CBD5E1] font-medium"
         >
-          {eventConfig.venue} · Malikpur, Faisalabad
+          {eventConfig.venue} · Daewoo Road, Faisalabad
         </motion.p>
       </div>
     </motion.div>

@@ -923,7 +923,7 @@ export const CinematicScrollJourney: React.FC<CinematicScrollJourneyProps> = ({
                 <div className="pt-2 border-t border-[#ECC872]/25 w-full">
                   <p className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-white font-semibold">
                     <MapPin className="w-3.5 h-3.5 shrink-0 text-[#ECC872]" />
-                    <span>{eventConfig.venue}, Malikpur, Faisalabad</span>
+                    <span>{eventConfig.venue}, Daewoo Road, Faisalabad</span>
                   </p>
                 </div>
               </div>
