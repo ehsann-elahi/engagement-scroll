@@ -100,17 +100,17 @@ export const AzureCanvas: React.FC = () => {
 
       ctx.clearRect(0, 0, width, height);
 
-      // Soft twilight slate-blue ambient haze (upper-left)
+      // Subtle deep slate-midnight ambient haze (upper-left)
       const glow1 = ctx.createRadialGradient(
         width * 0.22,
-        height * 0.25,
+        height * 0.24,
         10,
         width * 0.22,
-        height * 0.25,
-        width * 0.48
+        height * 0.24,
+        width * 0.45
       );
-      glow1.addColorStop(0, 'rgba(65, 102, 168, 0.22)');
-      glow1.addColorStop(1, 'rgba(20, 32, 56, 0)');
+      glow1.addColorStop(0, 'rgba(38, 60, 102, 0.22)');
+      glow1.addColorStop(1, 'rgba(11, 18, 34, 0)');
       ctx.fillStyle = glow1;
       ctx.fillRect(0, 0, width, height);
 
@@ -121,10 +121,10 @@ export const AzureCanvas: React.FC = () => {
         10,
         width * 0.8,
         height * 0.76,
-        width * 0.44
+        width * 0.42
       );
-      glow2.addColorStop(0, 'rgba(236, 200, 114, 0.11)');
-      glow2.addColorStop(1, 'rgba(20, 32, 56, 0)');
+      glow2.addColorStop(0, 'rgba(236, 200, 114, 0.08)');
+      glow2.addColorStop(1, 'rgba(11, 18, 34, 0)');
       ctx.fillStyle = glow2;
       ctx.fillRect(0, 0, width, height);
 

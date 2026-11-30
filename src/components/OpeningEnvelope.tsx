@@ -41,10 +41,10 @@ export const OpeningEnvelope: React.FC<OpeningEnvelopeProps> = ({ isOpen, onOpen
     <motion.div
       initial={{ opacity: 1 }}
       exit={{ opacity: 0, scale: 1.05, transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] } }}
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto bg-[#142038]"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto bg-[#0B1222]"
       style={{
         background:
-          'radial-gradient(circle at 50% 24%, #233862 0%, #162542 52%, #0F1A2F 100%)',
+          'radial-gradient(circle at 50% 24%, #15223D 0%, #0C1426 54%, #080D19 100%)',
       }}
     >
       {/* Subtle architectural corner framing lines in Champagne Gold */}
@@ -53,9 +53,9 @@ export const OpeningEnvelope: React.FC<OpeningEnvelopeProps> = ({ isOpen, onOpen
       <div className="absolute bottom-6 left-6 w-12 h-12 border-b border-l border-[#ECC872]/45 pointer-events-none" />
       <div className="absolute bottom-6 right-6 w-12 h-12 border-b border-r border-[#ECC872]/45 pointer-events-none" />
 
-      {/* Soft twilight sapphire & warm gold atmospheric pools */}
-      <div className="absolute top-[-10%] right-[-5%] w-96 h-96 rounded-full bg-[#385994]/28 blur-3xl pointer-events-none" />
-      <div className="absolute bottom-[-12%] left-[-5%] w-96 h-96 rounded-full bg-[#ECC872]/12 blur-3xl pointer-events-none" />
+      {/* Soft deep slate & warm gold atmospheric pools */}
+      <div className="absolute top-[-10%] right-[-5%] w-96 h-96 rounded-full bg-[#243963]/24 blur-3xl pointer-events-none" />
+      <div className="absolute bottom-[-12%] left-[-5%] w-96 h-96 rounded-full bg-[#ECC872]/10 blur-3xl pointer-events-none" />
 
       <div className="relative z-10 w-full max-w-xl text-center space-y-6 my-auto py-6">
         {/* Bismillah in Luminous Champagne Gold */}
@@ -195,7 +195,7 @@ export const OpeningEnvelope: React.FC<OpeningEnvelopeProps> = ({ isOpen, onOpen
           transition={{ duration: 0.9, delay: 0.45 }}
           className="text-xs uppercase tracking-[0.24em] text-[#CBD5E1] font-medium"
         >
-          {eventConfig.venue} · Faisalabad
+          {eventConfig.venue} · Malikpur, Faisalabad
         </motion.p>
       </div>
     </motion.div>

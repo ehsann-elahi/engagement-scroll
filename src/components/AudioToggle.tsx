@@ -32,7 +32,7 @@ export const AudioToggle: React.FC = () => {
       <button
         onClick={handleToggle}
         aria-label={isMuted ? 'Unmute music' : 'Mute music'}
-        className="group relative flex items-center gap-2.5 px-4 py-2 rounded-full bg-[#15233E]/85 hover:bg-[#1D3054] backdrop-blur-xl border border-[#ECC872]/40 text-[#F8FAFC] transition-all duration-300 shadow-[0_8px_28px_rgba(5,11,24,0.45)] hover:shadow-[0_0_22px_rgba(236,200,114,0.28)] cursor-pointer"
+        className="group relative flex items-center gap-2.5 px-4 py-2 rounded-full bg-[#0C1426]/88 hover:bg-[#13203A] backdrop-blur-xl border border-[#ECC872]/40 text-[#F8FAFC] transition-all duration-300 shadow-[0_8px_28px_rgba(2,6,16,0.55)] hover:shadow-[0_0_22px_rgba(236,200,114,0.28)] cursor-pointer"
       >
         {!isMuted ? (
           <div className="flex items-end gap-[2.5px] h-3.5" aria-hidden="true">

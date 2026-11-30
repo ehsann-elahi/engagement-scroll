@@ -17,15 +17,15 @@
 
   html {
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
-    background-color: #142038;
+    background-color: #0B1222;
     color: #F8FAFC;
   }
 
   body {
     background:
-      radial-gradient(circle at 22% 18%, rgba(56, 89, 148, 0.42) 0%, transparent 52%),
-      radial-gradient(circle at 82% 76%, rgba(236, 200, 114, 0.12) 0%, transparent 48%),
-      linear-gradient(160deg, #1B2C4D 0%, #14223C 45%, #182847 75%, #0F1A2F 100%);
+      radial-gradient(circle at 22% 20%, rgba(34, 54, 92, 0.44) 0%, transparent 50%),
+      radial-gradient(circle at 80% 76%, rgba(236, 200, 114, 0.09) 0%, transparent 46%),
+      linear-gradient(160deg, #101A2F 0%, #0B1222 45%, #0E172A 76%, #080D19 100%);
     background-attachment: fixed;
     color: #F8FAFC;
     font-family: 'Manrope', system-ui, sans-serif;
@@ -33,12 +33,12 @@
     overflow-x: hidden;
   }
 
-  /* Custom champagne gold & twilight scrollbar */
+  /* Custom champagne gold & midnight scrollbar */
   ::-webkit-scrollbar {
     width: 7px;
   }
   ::-webkit-scrollbar-track {
-    background: #101B31;
+    background: #080D19;
   }
   ::-webkit-scrollbar-thumb {
     background: linear-gradient(180deg, #ECC872, #C99B3B);
@@ -50,18 +50,18 @@
 }
 
 /* ========================================================= */
-/* TWILIGHT SAPPHIRE & CHAMPAGNE GOLD CRYSTAL GLASS SURFACES */
+/* DEEP MIDNIGHT SLATE & CHAMPAGNE GOLD CRYSTAL GLASS SURFACES */
 /* ========================================================= */
 .azure-glass {
   background: linear-gradient(
     145deg,
-    rgba(30, 48, 84, 0.72) 0%,
-    rgba(19, 31, 56, 0.78) 100%
+    rgba(19, 30, 54, 0.78) 0%,
+    rgba(11, 18, 34, 0.84) 100%
   );
-  border: 1px solid rgba(236, 200, 114, 0.32);
+  border: 1px solid rgba(236, 200, 114, 0.30);
   box-shadow:
-    0 24px 56px -14px rgba(5, 11, 24, 0.55),
-    inset 0 1px 1px rgba(255, 241, 197, 0.14);
+    0 24px 56px -14px rgba(2, 6, 16, 0.72),
+    inset 0 1px 1px rgba(255, 241, 197, 0.10);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
 }
@@ -69,14 +69,14 @@
 .azure-glass-strong {
   background: linear-gradient(
     155deg,
-    rgba(34, 54, 94, 0.78) 0%,
-    rgba(20, 33, 60, 0.86) 100%
+    rgba(21, 33, 59, 0.84) 0%,
+    rgba(12, 19, 36, 0.90) 100%
   );
-  border: 1px solid rgba(236, 200, 114, 0.38);
+  border: 1px solid rgba(236, 200, 114, 0.35);
   box-shadow:
-    0 30px 72px -16px rgba(5, 11, 24, 0.62),
-    inset 0 1px 1px rgba(255, 241, 197, 0.18),
-    0 0 38px -8px rgba(236, 200, 114, 0.10);
+    0 30px 72px -16px rgba(2, 6, 16, 0.78),
+    inset 0 1px 1px rgba(255, 241, 197, 0.14),
+    0 0 36px -8px rgba(236, 200, 114, 0.09);
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
 }
@@ -84,13 +84,13 @@
 .azure-arch {
   background: linear-gradient(
     180deg,
-    rgba(33, 52, 90, 0.76) 0%,
-    rgba(19, 31, 56, 0.84) 100%
+    rgba(20, 32, 56, 0.80) 0%,
+    rgba(11, 18, 34, 0.88) 100%
   );
-  border: 1px solid rgba(236, 200, 114, 0.34);
+  border: 1px solid rgba(236, 200, 114, 0.32);
   box-shadow:
-    0 28px 64px -16px rgba(5, 11, 24, 0.58),
-    inset 0 1px 0 rgba(255, 241, 197, 0.16);
+    0 28px 64px -16px rgba(2, 6, 16, 0.75),
+    inset 0 1px 0 rgba(255, 241, 197, 0.12);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
 }

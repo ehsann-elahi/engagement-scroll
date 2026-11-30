@@ -522,7 +522,7 @@ export const CinematicScrollJourney: React.FC<CinematicScrollJourneyProps> = ({
 
       {/* Persistent Minimalist Top Brand Bar */}
       <header className="fixed top-0 inset-x-0 z-40 px-5 sm:px-8 py-4 flex items-center justify-between pointer-events-none">
-        <div className="pointer-events-auto inline-flex items-center gap-3 px-4 py-2 rounded-full bg-[#15233E]/80 backdrop-blur-xl border border-[#ECC872]/35 shadow-[0_8px_24px_rgba(5,11,24,0.38)]">
+        <div className="pointer-events-auto inline-flex items-center gap-3 px-4 py-2 rounded-full bg-[#0C1426]/85 backdrop-blur-xl border border-[#ECC872]/35 shadow-[0_8px_24px_rgba(5,11,24,0.38)]">
           <span className="font-serif italic text-base sm:text-lg gold-text-foil font-bold tracking-wider">
             F &amp; A
           </span>
@@ -655,7 +655,7 @@ export const CinematicScrollJourney: React.FC<CinematicScrollJourneyProps> = ({
           </div>
 
           {/* Subtle Date & Venue Strip */}
-          <div className="mt-7 inline-flex flex-wrap items-center justify-center gap-x-4 gap-y-1 px-6 py-2.5 rounded-full bg-[#15233E]/75 backdrop-blur-md border border-[#ECC872]/35 text-xs uppercase tracking-[0.22em] text-[#F8FAFC] font-semibold">
+          <div className="mt-7 inline-flex flex-wrap items-center justify-center gap-x-4 gap-y-1 px-6 py-2.5 rounded-full bg-[#0C1426]/80 backdrop-blur-md border border-[#ECC872]/35 text-xs uppercase tracking-[0.22em] text-[#F8FAFC] font-semibold">
             <span>{eventConfig.dayDisplay}, {eventConfig.dateDisplay} {eventConfig.yearDisplay}</span>
             <span className="hidden sm:inline text-[#ECC872]">·</span>
             <span className="text-[#FFF1C5]">{eventConfig.timeDisplay}</span>
@@ -832,7 +832,7 @@ export const CinematicScrollJourney: React.FC<CinematicScrollJourneyProps> = ({
         </svg>
 
         <div className="relative z-10 max-w-4xl mx-auto space-y-8">
-          <div className="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-[#15233E]/80 border border-[#ECC872]/40 backdrop-blur-md">
+          <div className="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-[#0C1426]/85 border border-[#ECC872]/40 backdrop-blur-md">
             <Sparkles className="w-3.5 h-3.5 text-[#ECC872]" />
             <span className="text-[11px] uppercase tracking-[0.28em] text-[#FFF1C5] font-bold">
               Sacred Blessing
@@ -923,7 +923,7 @@ export const CinematicScrollJourney: React.FC<CinematicScrollJourneyProps> = ({
                 <div className="pt-2 border-t border-[#ECC872]/25 w-full">
                   <p className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-white font-semibold">
                     <MapPin className="w-3.5 h-3.5 shrink-0 text-[#ECC872]" />
-                    <span>{eventConfig.venue}, Faisalabad</span>
+                    <span>{eventConfig.venue}, Malikpur, Faisalabad</span>
                   </p>
                 </div>
               </div>
@@ -998,18 +998,18 @@ export const CinematicScrollJourney: React.FC<CinematicScrollJourneyProps> = ({
             </p>
           </div>
 
-          {/* Clean Venue Showcase Ribbon — ZERO GPS Coordinates */}
-          <div className="bg-[#111D35]/75 backdrop-blur-xl border border-[#ECC872]/35 rounded-3xl p-6 sm:p-8 max-w-2xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
+          {/* Clean Venue Showcase Ribbon — Exact Verified Location, ZERO GPS */}
+          <div className="bg-[#0A1120]/82 backdrop-blur-xl border border-[#ECC872]/35 rounded-3xl p-6 sm:p-8 max-w-2xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
             <div className="flex flex-col sm:flex-row items-center gap-4">
-              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#FFF1C5] via-[#ECC872] to-[#C99B3B] text-[#0F1A2F] flex items-center justify-center shrink-0 shadow-md">
+              <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#FFF1C5] via-[#ECC872] to-[#C99B3B] text-[#0B1222] flex items-center justify-center shrink-0 shadow-md">
                 <MapPin className="w-6 h-6" />
               </div>
               <div className="space-y-1">
                 <p className="font-serif text-2xl text-white font-medium leading-tight">
-                  The Cottage Marquee
+                  {eventConfig.venue}
                 </p>
                 <p className="text-xs sm:text-sm text-[#CBD5E1] font-light">
-                  Daewoo Road, Faisalabad, Pakistan
+                  {eventConfig.venueFullAddress}
                 </p>
               </div>
             </div>
